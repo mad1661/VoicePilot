@@ -1,0 +1,14 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "v1": {
+      "counts": {
+        ".read": true,
+        "$code": {
+          ".write": "$code.matches(/^(probe|new|new_note|new_document|new_window|new_tab|new_folder|new_project|new_file|new_layer|new_group|new_playlist|new_reminder|new_event|new_message|new_sheet|new_presentation|new_slide|new_page|new_section|new_recording|show_sidebar|hide_sidebar|show_toolbar|hide_toolbar|show_inspector|hide_inspector|show_all_tabs|show_bookmarks|show_downloads|show_tab_bar|hide_tab_bar|show_status_bar|hide_status_bar|show_rulers|hide_rulers|show_grid|hide_grid|zoom_in|zoom_out|actual_size|enter_full_screen|exit_full_screen|select_all|bold|italic|underline|find|find_next|find_previous|insert_table|insert_link|bring_all_to_front|show_colors|show_fonts|show_layers|show_navigator|show_preview)$/) && newData.isNumber() && newData.getPriority() == null && ((!data.exists() && newData.val() == 1) || (data.isNumber() && newData.val() == data.val() + 1))"
+        }
+      }
+    }
+  }
+}

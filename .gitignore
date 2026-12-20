@@ -1,0 +1,63 @@
+# Swift / Xcode
+.build/
+dist/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+.swiftpm/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# VoicePilot local user data (never commit)
+**/voiceprint.json
+**/traces.jsonl
+**/usage.json
+**/VoicePilot/models/
+*.mlpackage/
+*.onnx
+*.mlmodelc/
+
+# Secrets / keys (use Keychain locally)
+*.pem
+*.p12
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.python-version
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# MLX / training outputs
+training/data/
+training/output/
+wandb/
+*.safetensors
+*.npz
+
+# Editor
+.idea/
+*.swp
+*.swo
+.vscode/HANDOFF.md
+
+# Internal notes
+HANDOFF.md
+
+# Internal notes
+/HANDOFF.md
